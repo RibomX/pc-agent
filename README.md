@@ -1,4 +1,9 @@
-# PC Agent
+# PC Agent – free AI agent that controls your Windows PC and Android phone
+
+**Computer use and phone automation with free AI:** a Windows desktop app and an **MCP server**
+that lets Gemini, Claude, ChatGPT or a local model (Ollama, LM Studio) see the screen, click, type,
+open apps and run commands on your PC, and control an Android phone over ADB wireless debugging
+(no root, no app on the phone).
 
 Let a **free** AI use your Windows PC – and your Android phone – for you. Type what you want
 ("Open YouTube and play relaxing music", "Launch Rocket League") and watch it happen on a live view
